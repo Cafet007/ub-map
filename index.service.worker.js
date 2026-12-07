@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796627309|3434782';
+const CACHE_VERSION = '1796633254|3288981';
 /** @type {string} */
 const CACHE_PREFIX = 'World After Impa-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
